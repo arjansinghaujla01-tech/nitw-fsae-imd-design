@@ -1,3 +1,5 @@
+![IMD equivalent circuit](IMD/IMD-equivalent-circuit.png)
+
 ## IMD Architecture & Documentation Gaps:
 
 Initial development began with a comparator circuit reading the Bender IMD’s PWM output.
