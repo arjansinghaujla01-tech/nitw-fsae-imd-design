@@ -1,0 +1,19 @@
+(footprint "DIP14_SOCKET_VIRTUAL"
+	(version 20240108)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "BOM-only marker for the DIP-14 socket (LCSC C2325). Its pads are the U1 footprint pads.")
+	(attr exclude_from_pos_files)
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+	(property "Value" "DIP14_SOCKET_VIRTUAL"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects (font (size 1 1) (thickness 0.15)))
+	)
+)

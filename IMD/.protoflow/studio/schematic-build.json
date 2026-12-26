@@ -1,0 +1,1923 @@
+{
+  "version": 1,
+  "document": "IMD.kicad_sch",
+  "schematic": "IMD.kicad_sch",
+  "sha256": "a151ef293e58a37766e85d7a9674fff286749e97c2d2b8abdd3d2f9a6b63b8ba",
+  "root_uuid": "aca090ee-4cba-40f7-a3b7-a16572d72772",
+  "updated_at": "2026-12-06T14:00:04.346794Z",
+  "spec": {
+    "title": "IMD Fault Latch",
+    "rev": "A",
+    "company": "Formula Student EV",
+    "rails": [
+      "+12V",
+      "+12V_PROT"
+    ],
+    "symbols": {
+      "TERM_L": {
+        "lcsc": "C474952",
+        "left": [
+          "1",
+          "2"
+        ]
+      },
+      "TERM_R": {
+        "lcsc": "C474952",
+        "right": [
+          "1",
+          "2"
+        ]
+      },
+      "NPN": {
+        "lcsc": "C7420337",
+        "redraw": false
+      },
+      "DSW": {
+        "lcsc": "C81598",
+        "redraw": false
+      },
+      "DSCH": {
+        "lcsc": "C8678",
+        "redraw": false
+      },
+      "DFLY": {
+        "lcsc": "C727081",
+        "redraw": false
+      },
+      "LEDB": {
+        "lcsc": "C965827",
+        "redraw": false
+      },
+      "LEDG": {
+        "lcsc": "C965825",
+        "redraw": false
+      },
+      "LEDY": {
+        "lcsc": "C965824",
+        "redraw": false
+      },
+      "CD4013": {
+        "lcsc": "C5199",
+        "left": [
+          "6",
+          "4",
+          "",
+          "3",
+          "5"
+        ],
+        "right": [
+          "1",
+          "2",
+          "",
+          "12",
+          "13"
+        ],
+        "top": [
+          "14"
+        ],
+        "bottom": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      },
+      "RELAY": {
+        "lcsc": "C30431",
+        "left": [
+          "1",
+          "4"
+        ],
+        "right": [
+          "5",
+          "2",
+          "3"
+        ]
+      },
+      "SOCK": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "SOCKET",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "1"
+        ],
+        "reference": "SK",
+        "value": "DIP-14 socket"
+      },
+      "MH": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "MH",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "1"
+        ],
+        "reference": "H",
+        "value": "MountingHole"
+      }
+    },
+    "layout": [
+      [
+        "power",
+        "imd",
+        "latch"
+      ],
+      [
+        "reset",
+        "relay",
+        "ind",
+        "mech"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "power",
+        "title": "POWER INPUT",
+        "color": "red",
+        "parts": [
+          {
+            "ref": "J1",
+            "symbol": "TERM_R",
+            "value": "J_PWR",
+            "at": [
+              2,
+              6
+            ]
+          },
+          {
+            "ref": "D1",
+            "symbol": "DSCH",
+            "value": "SS34",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "C1",
+            "symbol": "C",
+            "value": "10uF",
+            "lcsc": "C14860",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric",
+            "fields": {
+              "Voltage": "25V"
+            }
+          },
+          {
+            "ref": "R1",
+            "symbol": "R",
+            "value": "3.3k",
+            "lcsc": "C26032",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED1",
+            "symbol": "LEDB",
+            "value": "PWR (blue)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "TP1",
+            "symbol": "TestPoint",
+            "value": "GND",
+            "at": [
+              32,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP2",
+            "symbol": "TestPoint",
+            "value": "GND",
+            "at": [
+              35,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP3",
+            "symbol": "TestPoint",
+            "value": "+12V_PROT",
+            "at": [
+              38,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J1.2": "GND",
+              "TP1.1": "GND",
+              "TP2.1": "GND",
+              "TP3.1": "+12V_PROT"
+            }
+          },
+          {
+            "chain": [
+              "@+12V",
+              "D1",
+              "+12V_PROT"
+            ],
+            "from": "J1.1",
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "C1",
+              "GND"
+            ],
+            "at": [
+              20,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R1",
+              "LED1",
+              "GND"
+            ],
+            "at": [
+              26,
+              2
+            ],
+            "dir": "down"
+          }
+        ]
+      },
+      {
+        "id": "imd",
+        "title": "IMD INPUT + FAULT STAGE",
+        "color": "green",
+        "parts": [
+          {
+            "ref": "J2",
+            "symbol": "TERM_R",
+            "value": "J_IMD",
+            "at": [
+              -8,
+              8
+            ]
+          },
+          {
+            "ref": "R2",
+            "symbol": "R",
+            "value": "2.2k",
+            "lcsc": "C17948",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R3",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED2",
+            "symbol": "LEDG",
+            "value": "IMD OK (green)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "R4",
+            "symbol": "R",
+            "value": "4.7k",
+            "lcsc": "C17936",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "Q1",
+            "symbol": "NPN",
+            "value": "BC847C",
+            "at": [
+              34,
+              12
+            ]
+          },
+          {
+            "ref": "R5",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C17902",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "TP4",
+            "symbol": "TestPoint",
+            "value": "OKHS",
+            "at": [
+              26,
+              2
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP5",
+            "symbol": "TestPoint",
+            "value": "FAULT",
+            "at": [
+              44,
+              6
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J2.1": "OKHS",
+              "J2.2": "GND",
+              "Q1.E": "GND",
+              "TP4.1": "OKHS",
+              "TP5.1": "FAULT",
+              "Q1.C": "FAULT",
+              "Q1.B": "Q1_B"
+            }
+          },
+          {
+            "chain": [
+              "@OKHS",
+              "R2",
+              "GND"
+            ],
+            "at": [
+              14,
+              6
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "R4",
+              "Q1_B"
+            ],
+            "from": "@OKHS",
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "R3",
+              "LED2",
+              "GND"
+            ],
+            "from": "@OKHS",
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R5",
+              "FAULT"
+            ],
+            "at": [
+              40,
+              2
+            ],
+            "dir": "down"
+          }
+        ]
+      },
+      {
+        "id": "latch",
+        "title": "LATCH (CD4013B)",
+        "color": "blue",
+        "parts": [
+          {
+            "ref": "U1",
+            "symbol": "CD4013",
+            "value": "CD4013BE",
+            "at": [
+              24,
+              12
+            ],
+            "footprint": "ProtoFlow_Parts:DIP-14_L17.8-W10.2-P2.54-BL",
+            "fields": {
+              "Socket": "IC-14P narrow DIP-14 socket, LCSC C2325"
+            }
+          },
+          {
+            "ref": "C2",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C24497",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric"
+          },
+          {
+            "ref": "D2",
+            "symbol": "DSW",
+            "value": "1N4148W",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "D3",
+            "symbol": "DSW",
+            "value": "1N4148W",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "R6",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C17902",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "TP6",
+            "symbol": "TestPoint",
+            "value": "SET_NODE",
+            "at": [
+              -4,
+              12
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP7",
+            "symbol": "TestPoint",
+            "value": "Q",
+            "at": [
+              40,
+              10
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP8",
+            "symbol": "TestPoint",
+            "value": "QN",
+            "at": [
+              43,
+              10
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "C4",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C24497",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric"
+          },
+          {
+            "ref": "R14",
+            "symbol": "R",
+            "value": "100k",
+            "lcsc": "C14675",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "D5",
+            "symbol": "DSW",
+            "value": "1N4148W",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "SK1",
+            "symbol": "SOCK",
+            "value": "DIP-14 socket (for U1)",
+            "at": [
+              38,
+              18
+            ],
+            "lcsc": "C2325",
+            "mpn": "IC-14P",
+            "manufacturer": "BOOMELE"
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "U1.4": "RESET1",
+              "U1.6": "SET_NODE",
+              "U1.3": "GND",
+              "U1.5": "GND",
+              "U1.7": "GND",
+              "U1.8": "GND",
+              "U1.9": "GND",
+              "U1.10": "GND",
+              "U1.11": "GND",
+              "U1.1": "Q",
+              "U1.2": "QN",
+              "TP6.1": "SET_NODE",
+              "TP7.1": "Q",
+              "TP8.1": "QN"
+            }
+          },
+          {
+            "nc": [
+              "U1.12",
+              "U1.13",
+              "SK1.1"
+            ]
+          },
+          {
+            "decouple": {
+              "pin": "U1.14",
+              "rail": "+12V_PROT",
+              "caps": [
+                "C2"
+              ]
+            }
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R6",
+              "@SET_NODE",
+              "D2",
+              "OKHS"
+            ],
+            "at": [
+              4,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "D3",
+              "BTN"
+            ],
+            "from": "@SET_NODE",
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "FAULT",
+              "D5",
+              "@RESET1",
+              "R14",
+              "GND"
+            ],
+            "at": [
+              4,
+              20
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "C4",
+              "+12V_PROT"
+            ],
+            "from": "@RESET1",
+            "dir": "right"
+          }
+        ]
+      },
+      {
+        "id": "reset",
+        "title": "RESET INPUT (external button)",
+        "color": "orange",
+        "parts": [
+          {
+            "ref": "J3",
+            "symbol": "TERM_L",
+            "value": "J_RST",
+            "at": [
+              20,
+              8
+            ]
+          },
+          {
+            "ref": "R7",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R8",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R9",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C17902",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "C3",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C24497",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric"
+          },
+          {
+            "ref": "TP9",
+            "symbol": "TestPoint",
+            "value": "BTN",
+            "at": [
+              2,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "TP9.1": "BTN"
+            }
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R7",
+              "J3.1"
+            ],
+            "at": [
+              16,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "R8",
+              "@BTN"
+            ],
+            "from": "J3.2",
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "R9",
+              "GND"
+            ],
+            "from": "@BTN",
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "C3",
+              "GND"
+            ],
+            "from": "@BTN",
+            "dir": "up"
+          }
+        ]
+      },
+      {
+        "id": "relay",
+        "title": "RELAY OUTPUT",
+        "color": "purple",
+        "parts": [
+          {
+            "ref": "K1",
+            "symbol": "RELAY",
+            "value": "SRD-12VDC-SL-C",
+            "at": [
+              26,
+              12
+            ]
+          },
+          {
+            "ref": "D4",
+            "symbol": "DFLY",
+            "value": "1N4007",
+            "in": "K",
+            "out": "A"
+          },
+          {
+            "ref": "Q2",
+            "symbol": "NPN",
+            "value": "BC847C",
+            "at": [
+              14,
+              26
+            ]
+          },
+          {
+            "ref": "R10",
+            "symbol": "R",
+            "value": "4.7k",
+            "lcsc": "C17936",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R11",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED3",
+            "symbol": "LEDY",
+            "value": "RELAY ON (amber)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "J5",
+            "symbol": "TERM_L",
+            "value": "J_SDC",
+            "at": [
+              44,
+              12
+            ]
+          },
+          {
+            "ref": "TP10",
+            "symbol": "TestPoint",
+            "value": "COIL_LOW",
+            "at": [
+              30,
+              26
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "K1.1": "+12V_PROT",
+              "K1.4": "COIL_LOW",
+              "Q2.E": "GND",
+              "Q2.C": "COIL_LOW",
+              "Q2.B": "Q2_B",
+              "TP10.1": "COIL_LOW",
+              "K1.5": "SDC_COM",
+              "K1.2": "SDC_NO",
+              "J5.1": "SDC_COM",
+              "J5.2": "SDC_NO"
+            }
+          },
+          {
+            "nc": [
+              "K1.3"
+            ]
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "D4",
+              "COIL_LOW"
+            ],
+            "at": [
+              6,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R11",
+              "LED3",
+              "COIL_LOW"
+            ],
+            "at": [
+              12,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "@Q",
+              "R10",
+              "@Q2_B"
+            ],
+            "at": [
+              0,
+              28
+            ],
+            "dir": "right"
+          }
+        ]
+      },
+      {
+        "id": "ind",
+        "title": "INDICATORS + LAMP OUTPUT",
+        "color": "teal",
+        "parts": [
+          {
+            "ref": "R12",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED4",
+            "symbol": "LEDY",
+            "value": "LATCH TRIPPED (amber)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "R13",
+            "symbol": "R",
+            "value": "4.7k",
+            "lcsc": "C17936",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "Q3",
+            "symbol": "NPN",
+            "value": "BC847C",
+            "at": [
+              20,
+              18
+            ]
+          },
+          {
+            "ref": "J4",
+            "symbol": "TERM_L",
+            "value": "J_LAMP",
+            "at": [
+              32,
+              10
+            ]
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "Q3.E": "GND",
+              "J4.1": "+12V_PROT",
+              "Q3.B": "Q3_B",
+              "Q3.C": "LAMP-",
+              "J4.2": "LAMP-"
+            }
+          },
+          {
+            "chain": [
+              "@QN",
+              "R12",
+              "LED4",
+              "GND"
+            ],
+            "at": [
+              2,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "R13",
+              "Q3_B"
+            ],
+            "from": "@QN",
+            "dir": "right"
+          }
+        ]
+      },
+      {
+        "id": "mech",
+        "title": "MOUNTING HOLES",
+        "color": "gray",
+        "parts": [
+          {
+            "ref": "H1",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              2
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "H2",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              5
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "H3",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              8
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "H4",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              11
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "nc": [
+              "H1.1",
+              "H2.1",
+              "H3.1",
+              "H4.1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "built_spec": {
+    "title": "IMD Fault Latch",
+    "rev": "A",
+    "company": "Formula Student EV",
+    "rails": [
+      "+12V",
+      "+12V_PROT"
+    ],
+    "symbols": {
+      "TERM_L": {
+        "lcsc": "C474952",
+        "left": [
+          "1",
+          "2"
+        ]
+      },
+      "TERM_R": {
+        "lcsc": "C474952",
+        "right": [
+          "1",
+          "2"
+        ]
+      },
+      "NPN": {
+        "lcsc": "C7420337",
+        "redraw": false
+      },
+      "DSW": {
+        "lcsc": "C81598",
+        "redraw": false
+      },
+      "DSCH": {
+        "lcsc": "C8678",
+        "redraw": false
+      },
+      "DFLY": {
+        "lcsc": "C727081",
+        "redraw": false
+      },
+      "LEDB": {
+        "lcsc": "C965827",
+        "redraw": false
+      },
+      "LEDG": {
+        "lcsc": "C965825",
+        "redraw": false
+      },
+      "LEDY": {
+        "lcsc": "C965824",
+        "redraw": false
+      },
+      "CD4013": {
+        "lcsc": "C5199",
+        "left": [
+          "6",
+          "4",
+          "",
+          "3",
+          "5"
+        ],
+        "right": [
+          "1",
+          "2",
+          "",
+          "12",
+          "13"
+        ],
+        "top": [
+          "14"
+        ],
+        "bottom": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      },
+      "RELAY": {
+        "lcsc": "C30431",
+        "left": [
+          "1",
+          "4"
+        ],
+        "right": [
+          "5",
+          "2",
+          "3"
+        ]
+      },
+      "SOCK": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "SOCKET",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "1"
+        ],
+        "reference": "SK",
+        "value": "DIP-14 socket"
+      },
+      "MH": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "MH",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "1"
+        ],
+        "reference": "H",
+        "value": "MountingHole"
+      }
+    },
+    "layout": [
+      [
+        "power",
+        "imd",
+        "latch"
+      ],
+      [
+        "reset",
+        "relay",
+        "ind",
+        "mech"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "power",
+        "title": "POWER INPUT",
+        "color": "red",
+        "parts": [
+          {
+            "ref": "J1",
+            "symbol": "TERM_R",
+            "value": "J_PWR",
+            "at": [
+              2,
+              6
+            ]
+          },
+          {
+            "ref": "D1",
+            "symbol": "DSCH",
+            "value": "SS34",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "C1",
+            "symbol": "C",
+            "value": "10uF",
+            "lcsc": "C14860",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric",
+            "fields": {
+              "Voltage": "25V"
+            }
+          },
+          {
+            "ref": "R1",
+            "symbol": "R",
+            "value": "3.3k",
+            "lcsc": "C26032",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED1",
+            "symbol": "LEDB",
+            "value": "PWR (blue)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "TP1",
+            "symbol": "TestPoint",
+            "value": "GND",
+            "at": [
+              32,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP2",
+            "symbol": "TestPoint",
+            "value": "GND",
+            "at": [
+              35,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP3",
+            "symbol": "TestPoint",
+            "value": "+12V_PROT",
+            "at": [
+              38,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J1.2": "GND",
+              "TP1.1": "GND",
+              "TP2.1": "GND",
+              "TP3.1": "+12V_PROT"
+            }
+          },
+          {
+            "chain": [
+              "@+12V",
+              "D1",
+              "+12V_PROT"
+            ],
+            "from": "J1.1",
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "C1",
+              "GND"
+            ],
+            "at": [
+              20,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R1",
+              "LED1",
+              "GND"
+            ],
+            "at": [
+              26,
+              2
+            ],
+            "dir": "down"
+          }
+        ]
+      },
+      {
+        "id": "imd",
+        "title": "IMD INPUT + FAULT STAGE",
+        "color": "green",
+        "parts": [
+          {
+            "ref": "J2",
+            "symbol": "TERM_R",
+            "value": "J_IMD",
+            "at": [
+              -8,
+              8
+            ]
+          },
+          {
+            "ref": "R2",
+            "symbol": "R",
+            "value": "2.2k",
+            "lcsc": "C17948",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R3",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED2",
+            "symbol": "LEDG",
+            "value": "IMD OK (green)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "R4",
+            "symbol": "R",
+            "value": "4.7k",
+            "lcsc": "C17936",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "Q1",
+            "symbol": "NPN",
+            "value": "BC847C",
+            "at": [
+              34,
+              12
+            ]
+          },
+          {
+            "ref": "R5",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C17902",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "TP4",
+            "symbol": "TestPoint",
+            "value": "OKHS",
+            "at": [
+              26,
+              2
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP5",
+            "symbol": "TestPoint",
+            "value": "FAULT",
+            "at": [
+              44,
+              6
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J2.1": "OKHS",
+              "J2.2": "GND",
+              "Q1.E": "GND",
+              "TP4.1": "OKHS",
+              "TP5.1": "FAULT",
+              "Q1.C": "FAULT",
+              "Q1.B": "Q1_B"
+            }
+          },
+          {
+            "chain": [
+              "@OKHS",
+              "R2",
+              "GND"
+            ],
+            "at": [
+              14,
+              6
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "R4",
+              "Q1_B"
+            ],
+            "from": "@OKHS",
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "R3",
+              "LED2",
+              "GND"
+            ],
+            "from": "@OKHS",
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R5",
+              "FAULT"
+            ],
+            "at": [
+              40,
+              2
+            ],
+            "dir": "down"
+          }
+        ]
+      },
+      {
+        "id": "latch",
+        "title": "LATCH (CD4013B)",
+        "color": "blue",
+        "parts": [
+          {
+            "ref": "U1",
+            "symbol": "CD4013",
+            "value": "CD4013BE",
+            "at": [
+              24,
+              12
+            ],
+            "footprint": "ProtoFlow_Parts:DIP-14_L17.8-W10.2-P2.54-BL",
+            "fields": {
+              "Socket": "IC-14P narrow DIP-14 socket, LCSC C2325"
+            }
+          },
+          {
+            "ref": "C2",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C24497",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric"
+          },
+          {
+            "ref": "D2",
+            "symbol": "DSW",
+            "value": "1N4148W",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "D3",
+            "symbol": "DSW",
+            "value": "1N4148W",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "R6",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C17902",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "TP6",
+            "symbol": "TestPoint",
+            "value": "SET_NODE",
+            "at": [
+              -4,
+              12
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP7",
+            "symbol": "TestPoint",
+            "value": "Q",
+            "at": [
+              40,
+              10
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "TP8",
+            "symbol": "TestPoint",
+            "value": "QN",
+            "at": [
+              43,
+              10
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "C4",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C24497",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric"
+          },
+          {
+            "ref": "R14",
+            "symbol": "R",
+            "value": "100k",
+            "lcsc": "C14675",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "D5",
+            "symbol": "DSW",
+            "value": "1N4148W",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "SK1",
+            "symbol": "SOCK",
+            "value": "DIP-14 socket (for U1)",
+            "at": [
+              38,
+              18
+            ],
+            "lcsc": "C2325",
+            "mpn": "IC-14P",
+            "manufacturer": "BOOMELE"
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "U1.4": "RESET1",
+              "U1.6": "SET_NODE",
+              "U1.3": "GND",
+              "U1.5": "GND",
+              "U1.7": "GND",
+              "U1.8": "GND",
+              "U1.9": "GND",
+              "U1.10": "GND",
+              "U1.11": "GND",
+              "U1.1": "Q",
+              "U1.2": "QN",
+              "TP6.1": "SET_NODE",
+              "TP7.1": "Q",
+              "TP8.1": "QN"
+            }
+          },
+          {
+            "nc": [
+              "U1.12",
+              "U1.13",
+              "SK1.1"
+            ]
+          },
+          {
+            "decouple": {
+              "pin": "U1.14",
+              "rail": "+12V_PROT",
+              "caps": [
+                "C2"
+              ]
+            }
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R6",
+              "@SET_NODE",
+              "D2",
+              "OKHS"
+            ],
+            "at": [
+              4,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "D3",
+              "BTN"
+            ],
+            "from": "@SET_NODE",
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "FAULT",
+              "D5",
+              "@RESET1",
+              "R14",
+              "GND"
+            ],
+            "at": [
+              4,
+              20
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "C4",
+              "+12V_PROT"
+            ],
+            "from": "@RESET1",
+            "dir": "right"
+          }
+        ]
+      },
+      {
+        "id": "reset",
+        "title": "RESET INPUT (external button)",
+        "color": "orange",
+        "parts": [
+          {
+            "ref": "J3",
+            "symbol": "TERM_L",
+            "value": "J_RST",
+            "at": [
+              20,
+              8
+            ]
+          },
+          {
+            "ref": "R7",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R8",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R9",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C17902",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "C3",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C24497",
+            "footprint": "Capacitor_SMD:C_1206_3216Metric"
+          },
+          {
+            "ref": "TP9",
+            "symbol": "TestPoint",
+            "value": "BTN",
+            "at": [
+              2,
+              4
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "TP9.1": "BTN"
+            }
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R7",
+              "J3.1"
+            ],
+            "at": [
+              16,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "R8",
+              "@BTN"
+            ],
+            "from": "J3.2",
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "R9",
+              "GND"
+            ],
+            "from": "@BTN",
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "C3",
+              "GND"
+            ],
+            "from": "@BTN",
+            "dir": "up"
+          }
+        ]
+      },
+      {
+        "id": "relay",
+        "title": "RELAY OUTPUT",
+        "color": "purple",
+        "parts": [
+          {
+            "ref": "K1",
+            "symbol": "RELAY",
+            "value": "SRD-12VDC-SL-C",
+            "at": [
+              26,
+              12
+            ]
+          },
+          {
+            "ref": "D4",
+            "symbol": "DFLY",
+            "value": "1N4007",
+            "in": "K",
+            "out": "A"
+          },
+          {
+            "ref": "Q2",
+            "symbol": "NPN",
+            "value": "BC847C",
+            "at": [
+              14,
+              26
+            ]
+          },
+          {
+            "ref": "R10",
+            "symbol": "R",
+            "value": "4.7k",
+            "lcsc": "C17936",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "R11",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED3",
+            "symbol": "LEDY",
+            "value": "RELAY ON (amber)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "J5",
+            "symbol": "TERM_L",
+            "value": "J_SDC",
+            "at": [
+              44,
+              12
+            ]
+          },
+          {
+            "ref": "TP10",
+            "symbol": "TestPoint",
+            "value": "COIL_LOW",
+            "at": [
+              30,
+              26
+            ],
+            "footprint": "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "K1.1": "+12V_PROT",
+              "K1.4": "COIL_LOW",
+              "Q2.E": "GND",
+              "Q2.C": "COIL_LOW",
+              "Q2.B": "Q2_B",
+              "TP10.1": "COIL_LOW",
+              "K1.5": "SDC_COM",
+              "K1.2": "SDC_NO",
+              "J5.1": "SDC_COM",
+              "J5.2": "SDC_NO"
+            }
+          },
+          {
+            "nc": [
+              "K1.3"
+            ]
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "D4",
+              "COIL_LOW"
+            ],
+            "at": [
+              6,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "+12V_PROT",
+              "R11",
+              "LED3",
+              "COIL_LOW"
+            ],
+            "at": [
+              12,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "@Q",
+              "R10",
+              "@Q2_B"
+            ],
+            "at": [
+              0,
+              28
+            ],
+            "dir": "right"
+          }
+        ]
+      },
+      {
+        "id": "ind",
+        "title": "INDICATORS + LAMP OUTPUT",
+        "color": "teal",
+        "parts": [
+          {
+            "ref": "R12",
+            "symbol": "R",
+            "value": "1k",
+            "lcsc": "C4410",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "LED4",
+            "symbol": "LEDY",
+            "value": "LATCH TRIPPED (amber)",
+            "in": "A",
+            "out": "K"
+          },
+          {
+            "ref": "R13",
+            "symbol": "R",
+            "value": "4.7k",
+            "lcsc": "C17936",
+            "footprint": "Resistor_SMD:R_1206_3216Metric"
+          },
+          {
+            "ref": "Q3",
+            "symbol": "NPN",
+            "value": "BC847C",
+            "at": [
+              20,
+              18
+            ]
+          },
+          {
+            "ref": "J4",
+            "symbol": "TERM_L",
+            "value": "J_LAMP",
+            "at": [
+              32,
+              10
+            ]
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "Q3.E": "GND",
+              "J4.1": "+12V_PROT",
+              "Q3.B": "Q3_B",
+              "Q3.C": "LAMP-",
+              "J4.2": "LAMP-"
+            }
+          },
+          {
+            "chain": [
+              "@QN",
+              "R12",
+              "LED4",
+              "GND"
+            ],
+            "at": [
+              2,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "R13",
+              "Q3_B"
+            ],
+            "from": "@QN",
+            "dir": "right"
+          }
+        ]
+      },
+      {
+        "id": "mech",
+        "title": "MOUNTING HOLES",
+        "color": "gray",
+        "parts": [
+          {
+            "ref": "H1",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              2
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "H2",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              5
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "H3",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              8
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          },
+          {
+            "ref": "H4",
+            "symbol": "MH",
+            "value": "M3",
+            "at": [
+              2,
+              11
+            ],
+            "footprint": "MountingHole:MountingHole_3.2mm_M3_Pad",
+            "exclude_from_bom": true
+          }
+        ],
+        "connect": [
+          {
+            "nc": [
+              "H1.1",
+              "H2.1",
+              "H3.1",
+              "H4.1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "symbol_cache": {}
+}

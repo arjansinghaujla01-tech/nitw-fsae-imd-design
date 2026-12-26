@@ -1,0 +1,2574 @@
+{
+  "meta": {
+    "version": 1,
+    "generator": "protoflow",
+    "name": "IMD"
+  },
+  "schematic": {},
+  "pcbnew": {},
+  "libraries": {
+    "symbols": [],
+    "footprints": []
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.127,
+        "min_clearance": 0.2,
+        "min_via_diameter": 0.5,
+        "min_through_hole_diameter": 0.3,
+        "min_via_annular_width": 0.1,
+        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.2,
+        "min_copper_edge_clearance": 0.5
+      }
+    }
+  },
+  "net_settings": {
+    "meta": {
+      "version": 4
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.3,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "tuning_profile": ""
+      },
+      {
+        "name": "PWR1",
+        "clearance": 0.3,
+        "track_width": 1.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "tuning_profile": ""
+      },
+      {
+        "name": "SDC",
+        "clearance": 1.5,
+        "track_width": 2.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Lamp Return",
+        "clearance": 0.3,
+        "track_width": 0.6,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Shutdown Contacts",
+        "clearance": 0.3,
+        "track_width": 1.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "tuning_profile": ""
+      },
+      {
+        "name": "IMD Power",
+        "clearance": 0.3,
+        "track_width": 1.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "tuning_profile": ""
+      },
+      {
+        "name": "IMD Signals",
+        "clearance": 0.3,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 6,
+        "tuning_profile": ""
+      },
+      {
+        "name": "IMD Lamp",
+        "clearance": 0.3,
+        "track_width": 0.6,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 7,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Shutdown Isolation",
+        "clearance": 1.5,
+        "track_width": 1.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 8,
+        "tuning_profile": ""
+      },
+      {
+        "name": "IMD Logic",
+        "clearance": 0.3,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 9,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Default_W1.50",
+        "clearance": 0.3,
+        "track_width": 1.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 10,
+        "tuning_profile": ""
+      },
+      {
+        "name": "IMD Logic_W0.65",
+        "clearance": 0.3,
+        "track_width": 0.65,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 11,
+        "tuning_profile": ""
+      },
+      {
+        "name": "IMD Power_W0.75",
+        "clearance": 0.3,
+        "track_width": 0.75,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 12,
+        "tuning_profile": ""
+      },
+      {
+        "name": "IMD Power_12V_IN_1.0A",
+        "clearance": 0.3,
+        "track_width": 1.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 13,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Default_BENDER_12V_1.0A",
+        "clearance": 0.3,
+        "track_width": 1.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "wire_width": 6,
+        "bus_width": 12,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 14,
+        "tuning_profile": ""
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "PWR1",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "PWR1",
+        "pattern": "/+12V"
+      },
+      {
+        "netclass": "PWR1",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "PWR1",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "/SDC_COM"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "/SDC_NO"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "SDC",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "PWR1",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/Q2_B"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/Q3_B"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "FAULT_LED_LOW"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "LATCH_TRIPPED_BUFFERED"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "Q_BUFFERED"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "R3_1"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Signals",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "/LAMP-"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Contacts",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "Lamp Return",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "+12V_PROT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/OKHS"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/QN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LATCH_TRIPPED_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/IMD_OKHS_RAW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/LATCH_FAULT_ACTIVE"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/LATCH_HEALTHY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET_BUTTON_NODE"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "12V_IN"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Lamp",
+        "pattern": "LAMP_DRIVE_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_IN"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "/SHTDN_OUT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "REMOTE_RESET_FEED"
+      },
+      {
+        "netclass": "IMD Power",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "SDC_COM"
+      },
+      {
+        "netclass": "Shutdown Isolation",
+        "pattern": "SDC_NO"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Power_12V_IN_1.0A",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power_W0.75",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic_W0.65",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "Default_BENDER_12V_1.0A",
+        "pattern": "BENDER_12V"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "Default_W1.50",
+        "pattern": "SDC_NC"
+      },
+      {
+        "netclass": "IMD Power_12V_IN_1.0A",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power_W0.75",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic_W0.65",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Power_12V_IN_1.0A",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power_W0.75",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic_W0.65",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Power_12V_IN_1.0A",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power_W0.75",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic_W0.65",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Power_12V_IN_1.0A",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power_W0.75",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic_W0.65",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Power_12V_IN_1.0A",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power_W0.75",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic_W0.65",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      },
+      {
+        "netclass": "IMD Power_12V_IN_1.0A",
+        "pattern": "/12V_IN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/FAULT"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/Q1_B"
+      },
+      {
+        "netclass": "IMD Power_W0.75",
+        "pattern": "/RELAY_COIL_LOW"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/RESET1"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "/SET_NODE"
+      },
+      {
+        "netclass": "IMD Logic_W0.65",
+        "pattern": "12V_SUPPLY"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "IMD_OKHS_CLEAN"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R11_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R12_2"
+      },
+      {
+        "netclass": "IMD Logic",
+        "pattern": "R1_2"
+      }
+    ]
+  }
+}

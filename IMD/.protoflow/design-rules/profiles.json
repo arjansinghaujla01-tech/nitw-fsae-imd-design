@@ -1,0 +1,298 @@
+{
+ "fingerprint": "89e8db75f875c6cc",
+ "nets": {
+  "n:12V_SUPPLY": {
+   "name": "12V_SUPPLY",
+   "kind": "power_rail",
+   "basis": "declared",
+   "numbers": {
+    "ics": "2",
+    "caps": "4"
+   }
+  },
+  "n:GND": {
+   "name": "GND",
+   "kind": "ground",
+   "basis": "structural"
+  },
+  "n:12V_IN": {
+   "name": "12V_IN",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:R1_2": {
+   "name": "R1_2",
+   "kind": "unclassified",
+   "basis": "heuristic"
+  },
+  "n:IMD_OKHS_RAW": {
+   "name": "IMD_OKHS_RAW",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:LATCH_RESET_FAULT": {
+   "name": "LATCH_RESET_FAULT",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:LATCH_RESET_ASYNC": {
+   "name": "LATCH_RESET_ASYNC",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:RESET_BUTTON_NODE": {
+   "name": "RESET_BUTTON_NODE",
+   "kind": "clock",
+   "basis": "heuristic",
+   "numbers": {
+    "routed": "59 mm",
+    "edge": "~1 ns (assumed CMOS)",
+    "knee": "~318 MHz",
+    "critical": "~29 mm"
+   }
+  },
+  "n:LATCH_HEALTHY": {
+   "name": "LATCH_HEALTHY",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:LATCH_FAULT_ACTIVE": {
+   "name": "LATCH_FAULT_ACTIVE",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "p:U1.12": {
+   "name": "N_339D8C90",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "p:U1.13": {
+   "name": "N_349D8E23",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:UNDERVOLT_RESET": {
+   "name": "UNDERVOLT_RESET",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:POWERUP_PULSE": {
+   "name": "POWERUP_PULSE",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "p:SK1.1": {
+   "name": "N_7F278F83",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:RELAY_COIL_LOW": {
+   "name": "RELAY_COIL_LOW",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:SDC_COM": {
+   "name": "SDC_COM",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:SDC_NO": {
+   "name": "SDC_NO",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:SDC_NC": {
+   "name": "SDC_NC",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:R11_2": {
+   "name": "R11_2",
+   "kind": "unclassified",
+   "basis": "heuristic"
+  },
+  "n:R12_2": {
+   "name": "R12_2",
+   "kind": "unclassified",
+   "basis": "heuristic"
+  },
+  "n:LAMP_DRIVE_LOW": {
+   "name": "LAMP_DRIVE_LOW",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:IMD_OKHS_CLEAN": {
+   "name": "IMD_OKHS_CLEAN",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:BENDER_12V": {
+   "name": "BENDER_12V",
+   "kind": "external_io",
+   "basis": "structural"
+  },
+  "n:SUPPLY_GOOD": {
+   "name": "SUPPLY_GOOD",
+   "kind": "digital_slow",
+   "basis": "structural"
+  },
+  "n:PWR_SENSE": {
+   "name": "PWR_SENSE",
+   "kind": "analog_sensitive",
+   "basis": "heuristic"
+  }
+ },
+ "parts": {
+  "R1": {
+   "roles": [
+    "pull_up(R1_2)"
+   ]
+  },
+  "R2": {
+   "roles": [
+    "pull_down(IMD_OKHS_RAW)"
+   ]
+  },
+  "R5": {
+   "roles": [
+    "pull_up(LATCH_RESET_FAULT)"
+   ]
+  },
+  "C2": {
+   "roles": [
+    "decoupling(12V_SUPPLY)"
+   ],
+   "numbers": {
+    "C": "100 nF",
+    "Operating temperature range (Max) stress": "50~/125 °C"
+   }
+  },
+  "R14": {
+   "roles": [
+    "pull_down(POWERUP_PULSE)"
+   ]
+  },
+  "D5": {
+   "roles": [
+    "protection(POWERUP_PULSE)"
+   ]
+  },
+  "R9": {
+   "roles": [
+    "pull_down(RESET_BUTTON_NODE)"
+   ]
+  },
+  "K1": {
+   "numbers": {
+    "Voltage rating stress": "12/12 V"
+   }
+  },
+  "R11": {
+   "roles": [
+    "pull_up(R11_2)"
+   ],
+   "numbers": {
+    "R": "1000 Ω"
+   }
+  },
+  "R12": {
+   "roles": [
+    "pull_up(R12_2)"
+   ],
+   "numbers": {
+    "R": "1000 Ω"
+   }
+  },
+  "C21": {
+   "roles": [
+    "decoupling(12V_SUPPLY)"
+   ],
+   "numbers": {
+    "C": "100 nF"
+   }
+  },
+  "D22": {
+   "roles": [
+    "protection(IMD_OKHS_CLEAN)"
+   ]
+  },
+  "C1": {
+   "roles": [
+    "bulk(12V_SUPPLY)"
+   ],
+   "numbers": {
+    "C": "100 µF",
+    "Voltage rating stress": "12/25 V"
+   }
+  },
+  "R26": {
+   "roles": [
+    "pull_down(LATCH_HEALTHY)"
+   ],
+   "numbers": {
+    "R": "100 kΩ"
+   }
+  },
+  "R27": {
+   "roles": [
+    "pull_down(LATCH_FAULT_ACTIVE)"
+   ],
+   "numbers": {
+    "R": "100 kΩ"
+   }
+  },
+  "C23": {
+   "roles": [
+    "decoupling(12V_SUPPLY)"
+   ],
+   "numbers": {
+    "C": "100 nF"
+   }
+  },
+  "R33": {
+   "roles": [
+    "pull_down(LATCH_RESET_ASYNC)"
+   ],
+   "numbers": {
+    "R": "100 kΩ"
+   }
+  },
+  "R29": {
+   "roles": [
+    "pull_up(PWR_SENSE)"
+   ],
+   "numbers": {
+    "R": "220 kΩ"
+   }
+  },
+  "R30": {
+   "roles": [
+    "pull_down(PWR_SENSE)"
+   ],
+   "numbers": {
+    "R": "10 kΩ"
+   }
+  },
+  "R31": {
+   "roles": [
+    "pull_up(SUPPLY_GOOD)"
+   ],
+   "numbers": {
+    "R": "10 kΩ"
+   }
+  },
+  "R32": {
+   "roles": [
+    "pull_up(UNDERVOLT_RESET)"
+   ],
+   "numbers": {
+    "R": "10 kΩ"
+   }
+  },
+  "C24": {
+   "numbers": {
+    "Voltage rating stress": "12/50 V"
+   }
+  }
+ }
+}

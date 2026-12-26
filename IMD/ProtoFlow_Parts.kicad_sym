@@ -1,0 +1,2888 @@
+(kicad_symbol_lib
+(version 20251024)
+(generator "Protoflow")
+(symbol "KF128-5.08-2P" (in_bom yes) (on_board yes) (property
+      "Reference"
+      "U"
+      (id 0)
+      (at 0 6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "KF128-5.08-2P"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Screw terminal"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "KF128-5.08-2P_0_1"
+      (rectangle
+        (start -1.27 3.81)
+        (end 3.81 -3.81)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (circle
+        (center 0.00 2.54)
+        (radius 0.38)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -3.81 1.27 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -3.81 -1.27 0)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:CONN-TH_P5.08_KF128-5.08-2P" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C474952" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "KF128-5.08-2P-AA" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "KEFA(科发)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/New-Quadratic-Unclassified-Data_Cixi-Kefa-Elec-KF128-5-08-2P_C474952.html" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "CD4013BE" (in_bom yes) (on_board yes) (property
+      "Reference"
+      "U"
+      (id 0)
+      (at 0 12.70 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "CD4013BE"
+      (id 1)
+      (at 0 -12.70 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "4000 Series"
+      (id 8)
+      (at 0 -27.94 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "CD4013BE_0_1"
+      (rectangle
+        (start -12.70 10.67)
+        (end 12.70 -10.67)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (circle
+        (center -11.43 9.40)
+        (radius 0.38)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center -11.43 9.40)
+        (radius 0.38)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -15.24 7.62 0)
+        (length 2.54)
+        (name "Q1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -15.24 5.08 0)
+        (length 2.54)
+        (name "~{Q1}" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -15.24 2.54 0)
+        (length 2.54)
+        (name "CLOCK1" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -15.24 0.00 0)
+        (length 2.54)
+        (name "RESET1" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -15.24 -2.54 0)
+        (length 2.54)
+        (name "D1" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -15.24 -5.08 0)
+        (length 2.54)
+        (name "SET1" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27))))
+      )
+      (pin power_in line
+        (at -15.24 -7.62 0)
+        (length 2.54)
+        (name "VSS" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 15.24 -7.62 180)
+        (length 2.54)
+        (name "SET2" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 15.24 -5.08 180)
+        (length 2.54)
+        (name "D2" (effects (font (size 1.27 1.27))))
+        (number "9" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 15.24 -2.54 180)
+        (length 2.54)
+        (name "RESET2" (effects (font (size 1.27 1.27))))
+        (number "10" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 15.24 0.00 180)
+        (length 2.54)
+        (name "CLOCK2" (effects (font (size 1.27 1.27))))
+        (number "11" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 15.24 2.54 180)
+        (length 2.54)
+        (name "~{Q2}" (effects (font (size 1.27 1.27))))
+        (number "12" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 15.24 5.08 180)
+        (length 2.54)
+        (name "Q2" (effects (font (size 1.27 1.27))))
+        (number "13" (effects (font (size 1.27 1.27))))
+      )
+      (pin power_in line
+        (at 15.24 7.62 180)
+        (length 2.54)
+        (name "VDD" (effects (font (size 1.27 1.27))))
+        (number "14" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:DIP-14_L19.2-W6.6-P2.54-LS10.9-BL" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C5199" (at 0.0 -25.4 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "CD4013BE" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "TI(德州仪器)" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/4000-Series_TI_CD4013BE_CD4013BE_C5199.html" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "SRD-12VDC-SL-C" (pin_names hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "Relay"
+      (id 0)
+      (at 0 11.43 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "SRD-12VDC-SL-C"
+      (id 1)
+      (at 0 -11.43 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Power Relays"
+      (id 8)
+      (at 0 -26.67 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (property
+      "ki_description"
+      "SRD-12VDC-SL-C"
+      (id 9)
+      (at 0 -29.21 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "SRD-12VDC-SL-C_0_1"
+      (rectangle
+        (start -4.57 11.43)
+        (end 5.59 -11.43)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (arc
+        (start 4.32 -6.10)
+        (mid 4.32 -6.60)
+        (end 4.32 -6.10)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (arc
+        (start -3.30 -6.10)
+        (mid -3.30 -6.60)
+        (end -3.30 -6.10)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (arc
+        (start -3.30 6.60)
+        (mid -3.30 6.10)
+        (end -3.30 6.60)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (arc
+        (start 4.32 1.52)
+        (mid 4.32 1.02)
+        (end 4.32 1.52)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (arc
+        (start 4.32 6.60)
+        (mid 4.32 6.10)
+        (end 4.32 6.60)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -3.30 -6.35) (xy -0.76 -6.35)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 1.78 -6.35) (xy 4.32 -6.35)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 1.78 -8.89) (xy -0.76 -8.89) (xy -0.76 -3.81) (xy 1.78 -3.81) (xy 1.78 -8.89)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 4.32 1.27) (xy 1.27 1.27) (xy 1.27 3.81)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -3.30 6.35) (xy -0.25 6.35)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 4.32 6.35) (xy 2.79 6.35)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 1.27 3.81) (xy 2.79 7.62)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin input line
+        (at -10.16 -6.35 0)
+        (length 5.08)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin input line
+        (at -10.16 6.35 0)
+        (length 5.08)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin input line
+        (at 10.16 6.35 180)
+        (length 5.08)
+        (name "3" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin input line
+        (at 10.16 -6.35 180)
+        (length 5.08)
+        (name "4" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+      (pin input line
+        (at 10.16 1.27 180)
+        (length 5.08)
+        (name "5" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RELAY-TH_SRD-XXVDC-XL-C" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C30431" (at 0.0 -24.13 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "SRD-12VDC-SL-C" (at 0.0 -21.59 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "松乐" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Relays_SRD-12VDC-SL-C_C30431.html" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "ICseat14P" (in_bom yes) (on_board yes) (property
+      "Reference"
+      "SK"
+      (id 0)
+      (at 0 12.70 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "IC seat 14P"
+      (id 1)
+      (at 0 -12.70 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "IC Sockets"
+      (id 8)
+      (at 0 -27.94 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "ICseat14P_0_1"
+      (rectangle
+        (start -3.81 10.16)
+        (end 3.81 -10.16)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (circle
+        (center -2.54 8.89)
+        (radius 0.38)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -6.35 7.62 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -6.35 5.08 0)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -6.35 2.54 0)
+        (length 2.54)
+        (name "3" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -6.35 0.00 0)
+        (length 2.54)
+        (name "4" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -6.35 -2.54 0)
+        (length 2.54)
+        (name "5" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -6.35 -5.08 0)
+        (length 2.54)
+        (name "6" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -6.35 -7.62 0)
+        (length 2.54)
+        (name "7" (effects (font (size 1.27 1.27))))
+        (number "7" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 6.35 -7.62 180)
+        (length 2.54)
+        (name "8" (effects (font (size 1.27 1.27))))
+        (number "8" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 6.35 -5.08 180)
+        (length 2.54)
+        (name "9" (effects (font (size 1.27 1.27))))
+        (number "9" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 6.35 -2.54 180)
+        (length 2.54)
+        (name "10" (effects (font (size 1.27 1.27))))
+        (number "10" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 6.35 0.00 180)
+        (length 2.54)
+        (name "11" (effects (font (size 1.27 1.27))))
+        (number "11" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 6.35 2.54 180)
+        (length 2.54)
+        (name "12" (effects (font (size 1.27 1.27))))
+        (number "12" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 6.35 5.08 180)
+        (length 2.54)
+        (name "13" (effects (font (size 1.27 1.27))))
+        (number "13" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 6.35 7.62 180)
+        (length 2.54)
+        (name "14" (effects (font (size 1.27 1.27))))
+        (number "14" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:DIP-14_L17.8-W10.2-P2.54-BL" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2325" (at 0.0 -25.4 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "IC-14P窄" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "BOOMELE(博穆精密)" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Sockets-For-ICs_14P-2-54mm-ICsocket_C2325.html" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "BC847C_C7420337" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "Q"
+      (id 0)
+      (at 0 10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "BC847C_C7420337"
+      (id 1)
+      (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Bipolar Transistors - BJT"
+      (id 8)
+      (at 0 -25.40 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "BC847C_C7420337_0_1"
+      (polyline
+        (pts
+          (xy 2.54 2.54) (xy 0.00 0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.76) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 2.29) (xy 0.00 -2.29)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -2.54) (xy 1.78 -1.27) (xy 1.02 -2.29) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at -2.54 0.00 0)
+        (length 2.54)
+        (name "B" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "C" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "E" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C7420337" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "BC847C" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "R+O(宏嘉诚)" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C7420337.pdf" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "1N4148W_C81598" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "1N4148W_C81598"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Switching Diode"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (property
+      "ki_description"
+      "1N4148W"
+      (id 9)
+      (at 0 -22.86 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "1N4148W_C81598_0_1"
+      (polyline
+        (pts
+          (xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.52) (xy 1.27 1.52)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -1.52) (xy -1.27 1.52)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 3.81)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 3.81)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:SOD-123F_L2.7-W1.6-LS3.8-RD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C81598" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "1N4148W" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "ST(先科)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Switching-Diode_1N4148W_C81598.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "SS34_C8678" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "SS34_C8678"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Schottky Barrier Diodes (SBD)"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (property
+      "ki_description"
+      "SS34"
+      (id 9)
+      (at 0 -22.86 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "SS34_C8678_0_1"
+      (polyline
+        (pts
+          (xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.78) (xy 1.27 1.52)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -0.00) (xy -1.27 -2.03) (xy -0.76 -2.03) (xy -0.76 -1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -0.00) (xy -1.27 2.03) (xy -1.78 2.03) (xy -1.78 1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 3.81)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 3.81)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:SMA_L4.3-W2.6-LS5.2-RD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C8678" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "SS34" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "MDD(辰达半导体)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_SS34_C8678.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "1N4007_C727081" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "1N4007_C727081"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Diodes - General Purpose"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "1N4007_C727081_0_1"
+      (polyline
+        (pts
+          (xy 1.27 1.78) (xy -1.27 -0.00) (xy 1.27 -1.78) (xy 1.27 1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -0.00) (xy -2.54 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -0.00) (xy 1.27 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.78) (xy -1.27 -1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:SMA_L4.3-W2.5-LS5.0-RD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C727081" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "1N4007" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "TWGMC(迪嘉)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Diodes-General-Purpose_TWGMC-1N4007_C727081.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "XL-3216UBC" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "LED"
+      (id 0)
+      (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "XL-3216UBC"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Light Emitting Diodes (LED)"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "XL-3216UBC_0_1"
+      (polyline
+        (pts
+          (xy -4.06 2.03) (xy -3.05 1.52) (xy -3.56 1.02) (xy -4.06 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -3.05 3.05) (xy -2.03 2.54) (xy -2.54 2.03) (xy -3.05 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 1.27 0.51) (xy -1.27 -1.27) (xy 1.27 -3.05) (xy 1.27 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.29 0.25) (xy -3.30 1.27) (xy -2.29 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.27) (xy -2.29 2.29) (xy -1.27 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -1.27) (xy -2.54 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.27) (xy 1.27 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 0.51) (xy -1.27 -3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 -1.27 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 -1.27 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:LED1206-RD_BLUE" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C965827" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "XL-3216UBC" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "XINGLIGHT(成兴光)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C965827.pdf" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "XL-3216UYC_C965824" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "LED"
+      (id 0)
+      (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "XL-3216UYC_C965824"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Light Emitting Diodes (LED)"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "XL-3216UYC_C965824_0_1"
+      (polyline
+        (pts
+          (xy -4.06 2.03) (xy -3.05 1.52) (xy -3.56 1.02) (xy -4.06 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -3.05 3.05) (xy -2.03 2.54) (xy -2.54 2.03) (xy -3.05 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 1.27 0.51) (xy -1.27 -1.27) (xy 1.27 -3.05) (xy 1.27 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.29 0.25) (xy -3.30 1.27) (xy -2.29 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.27) (xy -2.29 2.29) (xy -1.27 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -1.27) (xy -2.54 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.27) (xy 1.27 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 0.51) (xy -1.27 -3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 -1.27 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 -1.27 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:LED1206-RD_YELLOW-1" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C965824" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "XL-3216UYC" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "XINGLIGHT(成兴光)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C965824.pdf" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "XL-3216UGC" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "LED"
+      (id 0)
+      (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "XL-3216UGC"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Light Emitting Diodes (LED)"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "XL-3216UGC_0_1"
+      (polyline
+        (pts
+          (xy 1.27 -2.79) (xy -1.27 -1.27) (xy 1.27 0.51) (xy 1.27 -2.79)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.79 3.05) (xy -1.78 2.54) (xy -2.29 2.03) (xy -2.79 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -3.81 2.03) (xy -2.79 1.52) (xy -3.30 1.02) (xy -3.81 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 0.76) (xy -1.27 -3.30)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.02 1.27) (xy -2.79 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.03 0.25) (xy -3.81 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 -1.27 180)
+        (length 3.81)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 -1.27 0)
+        (length 3.81)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:LED1206-R-RD_GREEN" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C965825" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "XL-3216UGC" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "XINGLIGHT(成兴光)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C965825.pdf" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "2N7000_C232838" (pin_names hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "Q"
+      (id 0)
+      (at 0 10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "2N7000_C232838"
+      (id 1)
+      (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "MOSFETs"
+      (id 8)
+      (at 0 -25.40 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (property
+      "ki_description"
+      "N沟道，60V,200mA"
+      (id 9)
+      (at 0 -27.94 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "2N7000_C232838_0_1"
+      (polyline
+        (pts
+          (xy 0.00 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.00) (xy 2.54 -0.00) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.78) (xy 0.00 -1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.51 2.29) (xy -0.51 -2.29)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 2.29) (xy 0.00 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.51) (xy 0.00 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -2.29) (xy 0.00 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.54 -0.00) (xy -0.51 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 6.10 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.00) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0.00 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "D" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "G" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "S" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:TO-92-3_L4.9-W3.7-P1.27-L" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C232838" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "2N7000" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "onsemi(安森美)" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/MOSFET_ON-Semicon_2N7000_ON-Semicon-ON-2N7000_C232838.html" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "1N4148_C402212" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "1N4148_C402212"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Switching Diode"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "1N4148_C402212_0_1"
+      (polyline
+        (pts
+          (xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.78) (xy 1.27 1.52)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.78) (xy -1.27 -1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 3.81)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 3.81)
+        (name "C" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:DO-35_BD2.0-L4.2-P8.20-D0.5-RD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C402212" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "1N4148" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "LGE(鲁光)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Switching-Diode_LGE-1N4148_C402212.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "B3F-4055" (pin_names hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "KEY"
+      (id 0)
+      (at 0 6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "B3F-4055"
+      (id 1)
+      (at 0 -8.89 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Tactile Switches"
+      (id 8)
+      (at 0 -24.13 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (property
+      "ki_description"
+      "，12×12x7.3，:2.55N，:0.3mm"
+      (id 9)
+      (at 0 -26.67 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "B3F-4055_0_1"
+      (circle
+        (center 0.00 -2.03)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (circle
+        (center 0.00 -0.51)
+        (radius 0.25)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -2.29) (xy -0.25 -0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -2.79) (xy 0.00 -2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 1.27) (xy 0.00 -0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -3.81) (xy 0.00 -2.79)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.54 1.27) (xy 2.54 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.54 -3.81) (xy 2.54 -3.81)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 1.27 180)
+        (length 2.54)
+        (name "3" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 1.27 0)
+        (length 2.54)
+        (name "4" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 -3.81 0)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 -3.81 180)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:KEY-TH_4P-L12.0-W12.0-P5.00-LS13.4-EH" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C84931" (at 0.0 -21.59 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "B3F-4055" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "OMRON(欧姆龙)" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_OMRON_B3F-4055_12-12x7-3-Operational-force-2-55N-0-3mm_C84931.html" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "KF128-5.08-3P" (in_bom yes) (on_board yes) (property
+      "Reference"
+      "J"
+      (id 0)
+      (at 0 7.62 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "KF128-5.08-3P"
+      (id 1)
+      (at 0 -7.62 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Screw terminal"
+      (id 8)
+      (at 0 -22.86 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "KF128-5.08-3P_0_1"
+      (rectangle
+        (start -1.27 5.08)
+        (end 3.81 -5.08)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (circle
+        (center 0.00 3.81)
+        (radius 0.38)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -3.81 2.54 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -3.81 0.00 0)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -3.81 -2.54 0)
+        (length 2.54)
+        (name "3" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:CONN-TH_3P-P5.08_KF128-5.08-3P" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C474953" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "KF128-5.08-3P-AA" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "KEFA(科发)" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/New-Quadratic-Unclassified-Data_Cixi-Kefa-Elec-KF128-5-08-3P_C474953.html" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "1N4007_C2985028" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "1N4007_C2985028"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Diodes - General Purpose"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "1N4007_C2985028_0_1"
+      (polyline
+        (pts
+          (xy 1.27 1.78) (xy -1.27 -0.00) (xy 1.27 -1.78) (xy 1.27 1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -0.00) (xy -2.54 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -0.00) (xy 1.27 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.78) (xy -1.27 -1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:DO-41_BD2.4-L4.7-P8.70-D0.8-RD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2985028" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "1N4007" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "GOODWORK(固得沃克)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C2985028.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "1N4741APF" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "1N4741APF"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (symbol "1N4741APF_0_1"
+      (polyline
+        (pts
+          (xy 1.27 1.78) (xy -1.27 -0.00) (xy 1.27 -1.78) (xy 1.27 1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -0.00) (xy -2.54 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -0.00) (xy 1.27 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.03 2.03) (xy -1.27 1.52) (xy -1.27 -1.52) (xy -0.51 -2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:DO-41_BD2.8-L4.2-P8.00-D0.7-RD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C22393280" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "1N4741APF" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "ST(先科)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C22393280.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "XL-502UGD" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "U"
+      (id 0)
+      (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "XL-502UGD"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Light Emitting Diodes (LED)"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "XL-502UGD_0_1"
+      (polyline
+        (pts
+          (xy 1.27 0.51) (xy -1.27 -1.27) (xy 1.27 -3.05) (xy 1.27 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -3.05 3.05) (xy -2.03 2.54) (xy -2.54 2.03) (xy -3.05 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -4.06 2.03) (xy -3.05 1.52) (xy -3.56 1.02) (xy -4.06 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 0.51) (xy -1.27 -3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.27) (xy 1.27 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -1.27) (xy -2.54 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.27) (xy -2.29 2.29) (xy -1.27 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.29 0.25) (xy -3.30 1.27) (xy -2.29 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 -1.27 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 -1.27 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:LED-TH_BD5.9-P2.54-RD_GREEN" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2895548" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "XL-502UGD" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "XINGLIGHT(成兴光)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C2895548.pdf" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "BZX55C11_C5158985" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "BZX55C11_C5158985"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (symbol "BZX55C11_C5158985_0_1"
+      (polyline
+        (pts
+          (xy 1.78 1.27) (xy 1.27 0.76) (xy 1.27 -0.76) (xy 0.76 -1.27) (xy 0.76 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 1.27 -0.00) (xy -1.27 1.52) (xy -1.27 -1.52) (xy 1.27 -0.00) (xy 1.27 -0.00) (xy 1.27 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 3.81)
+        (name "C" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 3.81)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:DO-35_BD2.0-L4.0-P8.00-D0.5-FD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C5158985" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "BZX55C11" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "LGE(鲁光)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C5158985.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "25YXJ100M5X11" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "C"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "25YXJ100M5X11"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Aluminum Electrolytic Capacitors - Leaded"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "25YXJ100M5X11_0_1"
+      (arc
+        (start 1.21 -1.83)
+        (mid 0.51 0.09)
+        (end 1.33 1.95)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.51 2.03) (xy -0.51 -2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -0.00) (xy -0.51 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.51 -0.00) (xy 1.27 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.54 0.76) (xy -1.52 0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.03 1.27) (xy -2.03 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -3.81 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 3.81 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:CAP-TH_BD5.0-P2.00-D0.8-FD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C108360" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "25YXJ100M5X11" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "Rubycon(红宝石)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Aluminum-Electrolytic-Capacitors-Leaded_Rubycon_25YXJ100M5X11_100uF-25V_C108360.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "178MU0006" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "C"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "178MU0006"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Multilayer Ceramic Capacitors MLCC - Leaded"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "178MU0006_0_1"
+      (polyline
+        (pts
+          (xy -0.51 -2.03) (xy -0.51 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -0.00) (xy 0.51 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.51 2.03) (xy 0.51 -2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.51 -0.00) (xy -2.54 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:CAP-TH_L4.2-W3.5-P2.54-D0.5" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C5632430" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "178MU0006" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "KNSCHA(科尼盛)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C5632430.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "178MU0008" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "C"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "178MU0008"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Multilayer Ceramic Capacitors MLCC - Leaded"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "178MU0008_0_1"
+      (polyline
+        (pts
+          (xy -0.51 -2.03) (xy -0.51 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -0.00) (xy 0.51 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.51 2.03) (xy 0.51 -2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.51 -0.00) (xy -2.54 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:CAP-TH_L5.8-W3.6-P5.0-D0.6" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C5632432" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "178MU0008" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "KNSCHA(科尼盛)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C5632432.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MF1_4W-3.3KΩ±1%T52" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MF1/4W-3.3KΩ±1% T52"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MF1_4W-3.3KΩ±1%T52_0_1"
+      (rectangle
+        (start -2.54 1.02)
+        (end 2.54 -1.02)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.3-L6.5-P10.50-D0.5" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C119335" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MF1/4W-3.3KΩ±1% T" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "CCO(千志电子)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_3-3KR-3301-1_C119335.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MF1_4W-2.2KΩ±1%T52" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MF1/4W-2.2KΩ±1%T52"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MF1_4W-2.2KΩ±1%T52_0_1"
+      (rectangle
+        (start -2.54 1.27)
+        (end 2.54 -1.27)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.3-L6.5-P10.50-D0.5" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C714002" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MF1/4W-2.2KΩ±1%T52" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "华星机电" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_Huaxing-Mechanical-Elec-MF1-4W-2-2KO-1-T52_C714002.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MF1_4W-10K±1%-ST52" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MF1/4W-10K±1%-ST52"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MF1_4W-10K±1%-ST52_0_1"
+      (rectangle
+        (start -2.54 1.27)
+        (end 2.54 -1.27)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.7-L6.2-P10.20-D0.4" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2903232" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MF1/4W-10K±1%-ST52" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "VO(翔胜)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C2903232.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MF1_4W-4.7KΩ±1%T52" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MF1/4W-4.7KΩ±1% T52"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MF1_4W-4.7KΩ±1%T52_0_1"
+      (rectangle
+        (start -2.54 1.02)
+        (end 2.54 -1.02)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.3-L6.5-P10.50-D0.5" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C119339" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MF1/4W-4.7KΩ±1% T" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "CCO(千志电子)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_4-7KR-4701-1_C119339.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MFR-25FTE52-100K" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MFR-25FTE52-100K"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MFR-25FTE52-100K_0_1"
+      (rectangle
+        (start -2.54 1.02)
+        (end 2.54 -1.02)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.2-L6.5-P10.50-D0.6" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C172965" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MFR-25FTE52-100K" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "YAGEO(国巨)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_YAGEO-MFR-25FTE52-100K_C172965.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "BC547C" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "Q"
+      (id 0)
+      (at 0 10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "BC547C"
+      (id 1)
+      (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Bipolar Transistors - BJT"
+      (id 8)
+      (at 0 -25.40 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "BC547C_0_1"
+      (polyline
+        (pts
+          (xy 2.54 2.54) (xy 0.00 0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.76) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 2.29) (xy 0.00 -2.29)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -2.54) (xy 1.78 -1.27) (xy 1.02 -2.29) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at -2.54 0.00 0)
+        (length 2.54)
+        (name "B" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "C" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "E" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:TO-92-3_L4.9-W3.7-P1.27-L" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C713614" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "BC547C" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "LGE(鲁光)" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Transistors-NPN-PNP_LGE-BC547C_C713614.html" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "1N5819_C2474" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "D"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "1N5819_C2474"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Schottky Barrier Diodes (SBD)"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (property
+      "ki_description"
+      "1N5819"
+      (id 9)
+      (at 0 -22.86 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "1N5819_C2474_0_1"
+      (polyline
+        (pts
+          (xy -1.27 -1.52) (xy 1.27 -0.00) (xy -1.27 1.78) (xy -1.27 -1.52)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 2.03 -1.52) (xy 2.03 -1.78) (xy 1.52 -1.78) (xy 1.52 2.03) (xy 1.02 2.03) (xy 1.02 1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 3.81)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 3.81)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:DO-41_BD2.4-L4.7-P8.70-D0.9-FD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2474" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "1N5819" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "MDD(辰达半导体)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Schottky-Barrier-Diodes-SBD_1N5819_C2474.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "XL-502UBD" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "LED"
+      (id 0)
+      (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "XL-502UBD"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Light Emitting Diodes (LED)"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "XL-502UBD_0_1"
+      (polyline
+        (pts
+          (xy -4.06 2.03) (xy -3.05 1.52) (xy -3.56 1.02) (xy -4.06 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -3.05 3.05) (xy -2.03 2.54) (xy -2.54 2.03) (xy -3.05 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 1.27 0.51) (xy -1.27 -1.27) (xy 1.27 -3.05) (xy 1.27 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.29 0.25) (xy -3.30 1.27) (xy -2.29 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.27) (xy -2.29 2.29) (xy -1.27 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -1.27) (xy -2.54 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.27) (xy 1.27 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 0.51) (xy -1.27 -3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 -1.27 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 -1.27 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:LED-TH_BD5.9-P2.54-RD_BLUE" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2895496" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "XL-502UBD" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "XINGLIGHT(成兴光)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C2895496.pdf" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "XL-502UYD" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "U"
+      (id 0)
+      (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "XL-502UYD"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "LED Indication - Discrete"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "XL-502UYD_0_1"
+      (polyline
+        (pts
+          (xy -4.06 2.03) (xy -3.05 1.52) (xy -3.56 1.02) (xy -4.06 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -3.05 3.05) (xy -2.03 2.54) (xy -2.54 2.03) (xy -3.05 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 1.27 0.51) (xy -1.27 -1.27) (xy 1.27 -3.05) (xy 1.27 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.29 0.25) (xy -3.30 1.27) (xy -2.29 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.27) (xy -2.29 2.29) (xy -1.27 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -1.27) (xy -2.54 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.27) (xy 1.27 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 0.51) (xy -1.27 -3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 -1.27 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 -1.27 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:LED-TH_BD5.9-P2.54-RD_YELLOW" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2895494" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "XL-502UYD" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "XINGLIGHT(成兴光)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C2895494.pdf" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "ERS1HM100D11OT" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "C"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "ERS1HM100D11OT"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Aluminum Electrolytic Capacitors - Leaded"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "ERS1HM100D11OT_0_1"
+      (arc
+        (start 1.21 -1.83)
+        (mid 0.51 0.09)
+        (end 1.33 1.95)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.51 2.03) (xy -0.51 -2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -0.00) (xy -0.51 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.51 -0.00) (xy 1.27 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.54 0.76) (xy -1.52 0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.03 1.27) (xy -2.03 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -3.81 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 3.81 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:CAP-TH_BD5.0-P2.00-D0.8-FD" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C106654" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "ERS1HM100D11OT" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "AISHI(艾华集团)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Aluminum-Electrolytic-Capacitors-Leaded_10uF-20-50V_C106654.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "BC547CBU" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "Q"
+      (id 0)
+      (at 0 10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "BC547CBU"
+      (id 1)
+      (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Pre-ordered Products"
+      (id 8)
+      (at 0 -25.40 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "BC547CBU_0_1"
+      (polyline
+        (pts
+          (xy 0.00 2.29) (xy 0.00 -2.29)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.76) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 2.54) (xy 0.00 0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -2.54) (xy 1.78 -1.27) (xy 1.02 -2.29) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "E" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "C" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -2.54 0.00 0)
+        (length 2.54)
+        (name "B" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:TO-92-3_L4.9-W3.7-P1.27-L" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C896670" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "BC547CBU" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "onsemi(安森美)" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C896670.pdf" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MF1_4W-1KΩ±1%T52" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MF1/4W-1KΩ±1%T52"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MF1_4W-1KΩ±1%T52_0_1"
+      (rectangle
+        (start -2.54 1.27)
+        (end 2.54 -1.27)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.3-L6.5-P10.50-D0.5" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C713997" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MF1/4W-1KΩ±1%T52" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "华星机电" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_Huaxing-Mechanical-Elec-MF1-4W-1KO-1-T52_C713997.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MF1_4W-47K±1%-ST52" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MF1/4W-47K±1%-ST52"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MF1_4W-47K±1%-ST52_0_1"
+      (rectangle
+        (start -2.54 1.27)
+        (end 2.54 -1.27)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.7-L6.2-P10.20-D0.4" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2857423" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MF1/4W-47K±1%-ST52" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "VO(翔胜)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C2857423.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "STP55NF06L" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "Q"
+      (id 0)
+      (at 0 10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "STP55NF06L"
+      (id 1)
+      (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "MOSFETs"
+      (id 8)
+      (at 0 -25.40 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (property
+      "ki_description"
+      "STP55NF06L"
+      (id 9)
+      (at 0 -27.94 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "STP55NF06L_0_1"
+      (polyline
+        (pts
+          (xy 0.00 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.00) (xy 2.54 -0.00) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.78) (xy 0.00 -1.78)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.51 2.29) (xy -0.51 -2.29)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 2.29) (xy 0.00 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.51) (xy 0.00 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -2.29) (xy 0.00 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -2.54 -0.00) (xy -0.51 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 6.10 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.00) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0.00 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "D" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "G" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "S" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:TO-220-3_L10.0-W4.5-P2.54-L" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C77582" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "STP55NF06L" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "ST(意法半导体)" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/MOSFET_STMicroelectronics_STP55NF06L_STP55NF06L_C77582.html" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "BC547CBK" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "Q"
+      (id 0)
+      (at 0 10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "BC547CBK"
+      (id 1)
+      (at 0 -10.16 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (symbol "BC547CBK_0_1"
+      (polyline
+        (pts
+          (xy 2.54 2.54) (xy 0.00 0.76)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 -0.76) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.00 2.29) (xy 0.00 -2.29)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -2.54) (xy 1.78 -1.27) (xy 1.02 -2.29) (xy 2.54 -2.54)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at -2.54 0.00 0)
+        (length 2.54)
+        (name "B" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "C" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "E" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:TO-92-3_L4.6-W3.6-P1.27-L_1" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C3201550" (at 0.0 -22.86 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "BC547CBK" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "DIOTEC(德欧泰克)" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C3201550.pdf" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MF1_4W-470Ω±1%T52" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MF1/4W-470Ω±1% T52"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MF1_4W-470Ω±1%T52_0_1"
+      (rectangle
+        (start -2.54 1.02)
+        (end 2.54 -1.02)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.3-L6.5-P10.50-D0.5" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C119317" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MF1/4W-470Ω±1% T" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "CCO(千志电子)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_470R-4700-1_C119317.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "XL-502SURD" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "LED"
+      (id 0)
+      (at 0 3.81 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "XL-502SURD"
+      (id 1)
+      (at 0 -6.35 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Light Emitting Diodes (LED)"
+      (id 8)
+      (at 0 -21.59 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "XL-502SURD_0_1"
+      (polyline
+        (pts
+          (xy -4.06 2.03) (xy -3.05 1.52) (xy -3.56 1.02) (xy -4.06 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -3.05 3.05) (xy -2.03 2.54) (xy -2.54 2.03) (xy -3.05 3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy 1.27 0.51) (xy -1.27 -1.27) (xy 1.27 -3.05) (xy 1.27 0.51)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.29 0.25) (xy -3.30 1.27) (xy -2.29 0.25)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 1.27) (xy -2.29 2.29) (xy -1.27 1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -1.27 -1.27) (xy -2.54 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -1.27) (xy 1.27 -1.27)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -1.27 0.51) (xy -1.27 -3.05)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 -1.27 0)
+        (length 2.54)
+        (name "K" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 -1.27 180)
+        (length 2.54)
+        (name "A" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:LED-TH_BD5.9-P2.54-RD_RED" (at 0.0 -8.89 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C2895492" (at 0.0 -19.05 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "XL-502SURD" (at 0.0 -16.51 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "XINGLIGHT(成兴光)" (at 0.0 -13.969999999999999 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C2895492.pdf" (at 0.0 -11.43 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "TPS3710DDCR" (in_bom yes) (on_board yes) (property
+      "Reference"
+      "U"
+      (id 0)
+      (at 0 7.62 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "TPS3710DDCR"
+      (id 1)
+      (at 0 -7.62 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Monitors & Reset Circuits"
+      (id 8)
+      (at 0 -22.86 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "TPS3710DDCR_0_1"
+      (rectangle
+        (start -11.43 5.08)
+        (end 11.43 -5.08)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (circle
+        (center -10.79 4.44)
+        (radius 0.38)
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -13.97 2.54 0)
+        (length 2.54)
+        (name "OUT" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin power_in line
+        (at -13.97 0.00 0)
+        (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -13.97 -2.54 0)
+        (length 2.54)
+        (name "SENSE" (effects (font (size 1.27 1.27))))
+        (number "3" (effects (font (size 1.27 1.27))))
+      )
+      (pin power_in line
+        (at 13.97 -2.54 180)
+        (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "4" (effects (font (size 1.27 1.27))))
+      )
+      (pin power_in line
+        (at 13.97 0.00 180)
+        (length 2.54)
+        (name "VDD" (effects (font (size 1.27 1.27))))
+        (number "5" (effects (font (size 1.27 1.27))))
+      )
+      (pin power_in line
+        (at 13.97 2.54 180)
+        (length 2.54)
+        (name "GND" (effects (font (size 1.27 1.27))))
+        (number "6" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:TSOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C140262" (at 0.0 -20.32 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "TPS3710DDCR" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "TI(德州仪器)" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Microprocessor-Microcontroller-Supervisors_TI_TPS3710DDCR_TPS3710DDCR_C140262.html" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "178MU0005" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "C"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "178MU0005"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (symbol "178MU0005_0_1"
+      (polyline
+        (pts
+          (xy -0.51 -2.03) (xy -0.51 2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 2.54 -0.00) (xy 0.51 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy 0.51 2.03) (xy 0.51 -2.03)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (polyline
+        (pts
+          (xy -0.51 -0.00) (xy -2.54 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:CAP-TH_L5.8-W3.6-P5.0-D0.6" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C5632429" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "178MU0005" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "KNSCHA(科尼盛)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://www.lcsc.com/datasheet/C5632429.pdf" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "2010T1A250V" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "F"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "2010T1A250V"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Fuses with Leads (Through Hole)"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "2010T1A250V_0_1"
+      (rectangle
+        (start -2.54 1.02)
+        (end 2.54 -1.02)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (polyline
+        (pts
+          (xy -2.54 -0.00) (xy 2.54 -0.00)
+        )
+        (stroke (width 0) (type default))
+        (fill (type none))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:FUSE-TH_L8.5-W4.0-P5.08-D0.6" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C354900" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "2010T1A250V" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "WALTER(华德)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Others_Walter-Elec-2010T1A250V_C354900.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+(symbol "MFR-25FTE52-220K" (pin_names hide) (pin_numbers hide) (in_bom yes) (on_board yes) (property
+      "Reference"
+      "R"
+      (id 0)
+      (at 0 5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "Value"
+      "MFR-25FTE52-220K"
+      (id 1)
+      (at 0 -5.08 0)
+      (effects (font (size 1.27 1.27) ) )
+    ) (property
+      "ki_keywords"
+      "Through Hole Resistors"
+      (id 8)
+      (at 0 -20.32 0)
+      (effects (font (size 1.27 1.27) ) hide)
+    ) (symbol "MFR-25FTE52-220K_0_1"
+      (rectangle
+        (start -2.54 1.02)
+        (end 2.54 -1.02)
+        (stroke (width 0) (type default))
+        (fill (type background))
+      )
+      (pin passive line
+        (at 5.08 0.00 180)
+        (length 2.54)
+        (name "2" (effects (font (size 1.27 1.27))))
+        (number "2" (effects (font (size 1.27 1.27))))
+      )
+      (pin passive line
+        (at -5.08 0.00 0)
+        (length 2.54)
+        (name "1" (effects (font (size 1.27 1.27))))
+        (number "1" (effects (font (size 1.27 1.27))))
+      )
+    ) (property "Footprint" "ProtoFlow_Parts:RES-TH_BD2.4-L6.3-P10.30-D0.6" (at 0.0 -7.62 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 2)) (property "LCSC Part" "C172984" (at 0.0 -17.78 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 6)) (property "MPN" "MFR-25FTE52-220K" (at 0.0 -15.24 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 5)) (property "Manufacturer" "YAGEO(国巨)" (at 0.0 -12.7 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 4)) (property "Datasheet" "https://lcsc.com/product-detail/Metal-Film-Resistor-TH_YAGEO-MFR-25FTE52-220K_C172984.html" (at 0.0 -10.16 0.0) (show_name no) (do_not_autoplace no) (effects (font  (size 1.27 1.27)  )  hide) (id 3)))
+)
